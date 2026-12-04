@@ -1,0 +1,16 @@
+export const kitchen = [
+  { name:'Sandwiches & Breakfast', slug:'sandwiches-breakfast', video:'sandwich', dishes:[
+    ['Chilli Cheese Hot Dogs',8],['Toasted Sandwich',9],['Bacon Roll',9],['Omelette',11],['Chicken Burrito',12],['Chicken Burger',13],['Ala Mexicana Chicken',13],['Hamburger',15,'+ Cheese 2 ₼, + Bacon 2 ₼'],['Chicken Breast Sandwich',15],['Fish Sandwich',15],['Ala Mexicana Beef',15],['Beef Burrito',15],['Club Sandwich',18],['Steak Sandwich',18],['Chicken Quesadilla',18],['Full English Breakfast',20],['Smoked Salmon Sandwich',20],['Beef Quesadilla',20]
+  ]},
+  { name:'Starters', slug:'starters', video:'starters', dishes:[['Onion Rings',5],['Khinkali',5],['Potato Skins',6],['Spring Rolls',6],['Fried Smoked Cheese',6],['Fried Mushrooms',7],['Chicken Cajun Nuggets',8],['Chicken Wings',8],['Fried Halloumi',8],['Scampi',10],['Cheese Nachos',10],['Chicken Cheese Nachos',13],['Beef Cheese Nachos',15]]},
+  { name:'Salads', slug:'salads', video:'salads', dishes:[['Fresh Salad',7],['Chicken Salad',8],['Greek Salad',9],['Tuna Salad',10],['Chicken Caesar',12],['Shrimp Cocktail',15],['Seafood Caesar',17],['Smoked Salmon Salad',17]]},
+  { name:'Soups', slug:'soups', video:'soups', dishes:[['Lentil Soup',5],['Tomato Cream Soup',5],['Dushbara',5],['Beef Veggie Soup',6],['Chicken Noodle Soup',6],['Mushroom Cream Soup',6]]},
+  { name:'Pasta & Garnish', slug:'pasta-garnish', video:'pasta', dishes:[['French Fries',7],['Garlic Cheesy Mash',9],['Cheesy Fries',10],['Penne Arrabbiata',13],['Spaghetti Bolognese',15],['Spaghetti Carbonara',15],['Penne Alfredo',15],['Singapore Noodles',15],['Special Fried Rice',15],['Salami Pizza',15],['Chicken Pizza',15]]},
+  { name:'Main Course Poultry', slug:'main-course-poultry', video:'poultry', dishes:[['Schnitzel',13],['Chicken Pie',15],['Roast Chicken',15],['Chicken alla Italiana',17],['Chicken Cordon Bleu',17],['Manchurian Chicken',18],['Chicken ala Parisienne',18],['Chicken Korma',18],['Chicken Tikka Masala',18],['Chicken Curry',18],['Chicken Fajitas',18],['Chicken Skewer Kebab',18],['Chicken & Prawns',25]]},
+  { name:'Main Course Meat', slug:'main-course-meat', video:'meat', dishes:[['Beef Sausage & Chips',10],['Bangers & Mash',17],['Steak Pie',19],['Lamb Chops Kebab',23],['Liver, Onion & Bacon',23],['Lamb Shank',24],['Osso Buco',25],['Veal ala Parisienne',27],['Pork Chop',27],['Chorizo Steak',35],['Sabana Steak',35],['Steak',35],['Filet Mignon',35],['Beef Skewer Kebab',35],['Ribeye Steak',35]]},
+  { name:'Main Course Sea Food', slug:'main-course-seafood', video:'seafood', dishes:[['Fish & Chips',19],['Special Prawns',25],['Mushroom Prawns',25],['Prawns & Chicken',25],['Bacon-Wrapped Prawns',25],['Breaded Prawns & Tartar',25]]},
+  { name:'Desserts & Hot Drinks', slug:'desserts-hot-drinks', video:'deserts', dishes:[['Tea',2],['Apple Pie',5],['Ice Cream',5],['Coffee',5],['Cappuccino',5],['Hot Chocolate',5]]}
+];
+export const bar = [
+  ['Draft Beer','draftbeer.PNG'],['Bottled Beer','bottledbeer.PNG'],['Whiskey','whiskey.PNG'],['Vermouth','vermouth.PNG'],['Gin','gin.PNG'],['Rum','rum.PNG'],['Wine & Prosecco','wineproseco.PNG'],['Liqueurs & Bitters','liqueurs.PNG'],['Other Spirits','otherspirts.PNG'],['Soft Drinks','softdrinks.JPEG']
+];

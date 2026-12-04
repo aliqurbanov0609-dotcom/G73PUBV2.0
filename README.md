@@ -1,19 +1,39 @@
-# GARAGE 73 — Pub & Kitchen
+# GARAGE 73 PUB — digital menu (v2)
 
-Мобильное меню гастропаба в ретро-неоновом стиле. Проект включает выбор AZ / EN / RU, загрузку, хаб кухни и бара, девять категорий кухни с деталями блюд, десять категорий бара и списки напитков. На широких экранах композиция адаптируется под десктоп.
+Rebuilt from the supplied `G73PUB v2.zip` source package. The application UI is English-only.
 
-## Технологии
+## Included
+- Original `splash.MP4` and `section.MP4` as looping fullscreen video screens.
+- Tap zones over the BAR and KITCHEN areas on the section screen.
+- KITCHEN: all 9 categories and all menu entries/prices transcribed from the supplied README.
+- Static category hero photos extracted from the supplied category videos; original category videos are retained in `public/media/kitchen/`.
+- BAR: original category selection artwork and all 10 supplied category menu images.
+- Mobile-first layout with pinned header, horizontally scrolling category tabs, and vertically scrolling dish list.
 
-TanStack Start, React 19, TypeScript, Vite, CSS-анимации, Lucide и Netlify Image CDN. Авторские изображения кухни и бара находятся в `public/img`. Каталог и словари находятся в `src/data/menu.ts` и содержат демонстрационные данные.
+## Run locally
+Requires Node.js 20.19+ (Node 24 recommended).
 
-## Локальный запуск
+```bash
+npm install
+npm run dev -- --host 0.0.0.0
+```
 
-Установите зависимости командой `pnpm install`. Запустите `netlify dev --port 8889`, затем откройте `http://localhost:8889`. Node.js 22.13+ или 24. Сборку и проверку развертывания выполняет Netlify.
+## Production build
 
-## Навигация
+```bash
+npm run build
+npm run preview -- --host 0.0.0.0
+```
 
-Приложение открывается на выборе языка AZ / EN / RU; выбор языка запускает загрузку на 1,8 секунды и открывает хаб. BACK снимает один экран из стека; HOME очищает стек и открывает выбор языка. Escape повторяет BACK. Блюда и категории — настоящие кнопки всей площадью, карточки финальных списков напитков — обычные информационные блоки. Удержание категории бара запускает декоративную CSS-анимацию, короткое нажатие открывает список.
+Build output: `dist/client`.
 
-## Следующий этап
+## Deploy to Netlify
+Connect the Git repository and use the settings already declared in `netlify.toml`:
+- Build command: `npm run build`
+- Publish directory: `dist/client`
+- Node: `24`
 
-См. `PLAN.md`. Перед использованием гостями требуется утвердить реальное меню, цены, фотографии и информацию об аллергенах. Детали напитков следуют последнему требованию: финальные карточки без перехода в отдельный шоукейс.
+## Source fidelity notes
+- The Kitchen dish names, category names, prices, and hamburger add-ons follow the supplied README without substitutions.
+- Kitchen hero stills are single frames extracted from the matching supplied `.mov` files to satisfy the README requirement for static photos. Original videos are preserved separately.
+- The supplied BAR images are full-screen menu artwork; the category overview uses transparent tap zones aligned to its 10 category panels. Individual category images are shown full-screen.
